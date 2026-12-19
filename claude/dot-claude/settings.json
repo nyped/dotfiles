@@ -12,5 +12,6 @@
     "type": "command",
     "command": "~/.claude/statusline-command.sh"
   },
-  "outputStyle": "concise"
+  "outputStyle": "concise",
+  "tui": "fullscreen"
 }
